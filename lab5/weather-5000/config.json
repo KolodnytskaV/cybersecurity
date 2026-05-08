@@ -1,0 +1,6 @@
+{
+  "appName": "Weather Service",
+  "version": "1.0.0",
+  "mode": "default",
+  "port": 5000
+}

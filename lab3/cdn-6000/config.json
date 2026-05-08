@@ -1,0 +1,6 @@
+{
+  "appName": "CDN Server",
+  "version": "1.0.0",
+  "mode": "default",
+  "port": 7000
+}
